@@ -1,0 +1,16 @@
+
+> kenzo-space@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+✓ Ready in 1181ms
+✓ Running next.config.ts took 320ms
+Error: EPERM: operation not permitted, unlink '/sessions/rcw-0162vuhnehahnbtp5yvqqzdm/mnt/Downloads/kenzo-space/.next/dev/build-manifest.json'
+    at ignore-listed frames {
+  errno: -1,
+  code: 'EPERM',
+  syscall: 'unlink',
+  path: '/sessions/rcw-0162vuhnehahnbtp5yvqqzdm/mnt/Downloads/kenzo-space/.next/dev/build-manifest.json'
+}
+[?25h
