@@ -3,6 +3,8 @@ import { bookings, payments, users, rooms } from "@/lib/db/schema";
 import { count, sum, eq, desc } from "drizzle-orm";
 import { Users, Calendar, CreditCard, Building2, Clock, CheckCircle } from "lucide-react";
 
+export const dynamic = "force-dynamic";
+
 export default async function AdminDashboard() {
   const [totalBookings] = await db.select({ count: count() }).from(bookings);
   const [totalUsers] = await db.select({ count: count() }).from(users);
