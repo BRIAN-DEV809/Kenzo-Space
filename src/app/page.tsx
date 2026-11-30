@@ -146,8 +146,8 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-br from-teal-900/90 to-slate-900/90" />
         <div className="relative z-10 max-w-3xl mx-auto px-6 text-center">
           <h2 className="text-4xl sm:text-5xl font-black text-white mb-6">Ready to Transform Your Work?</h2>
-          <p className="text-teal-100 text-lg mb-4">hello@kenzospace.co.ke &nbsp;|&nbsp; +254 700 000 000</p>
-          <p className="text-slate-300 text-sm mb-10">Nairobi, Kenya — Mon–Fri 7am–9pm</p>
+          <p className="text-teal-100 text-lg mb-4">kimitibrian@gmail.com &nbsp;|&nbsp; +254 791249700</p>
+          <p className="text-slate-300 text-sm mb-10"> Bethel, Kosovo Mon–Fri 7am–9pm</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/signup" className="px-10 py-4 bg-teal-500 hover:bg-teal-400 text-white font-bold rounded-2xl transition-all shadow-xl shadow-teal-500/30">Start Free Trial</Link>
             <Link href="/about" className="px-10 py-4 bg-white/10 hover:bg-white/20 text-white font-bold rounded-2xl transition-all border border-white/25 backdrop-blur">Learn More</Link>

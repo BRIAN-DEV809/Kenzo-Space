@@ -12,7 +12,7 @@ const values = [
   { icon: Rocket, title: "Innovation", desc: "Always testing the next thing that makes work better." },
 ];
 
-const locations = ["San Francisco, CA","New York, NY","Austin, TX","Seattle, WA","Miami, FL","Chicago, IL","Los Angeles, CA","Boston, MA","Denver, CO","Atlanta, GA","Portland, OR","Nashville, TN"];
+const locations = ["Bethel, BA","New York, NY","Agulu, AG","Seattle, WA","Miami, FL","Chicago, IL","Los Angeles, CA","Boston, MA","Denver, CO","Atlanta, GA","Portland, OR","Nashville, TN"];
 
 export default function AboutPage() {
   return (
@@ -37,7 +37,7 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-black text-slate-900 mb-6">Our Mission</h2>
               <p className="text-slate-600 text-lg leading-relaxed mb-5">Kenzo Space was founded in 2018 with a simple belief: the best work in the world comes from people who feel energised, connected, and inspired by their environment.</p>
-              <p className="text-slate-600 leading-relaxed mb-5">We've grown from a single San Francisco loft to a network of 12 premium locations across the US — each one designed from the ground up to remove distractions and amplify output.</p>
+              <p className="text-slate-600 leading-relaxed mb-5">We've grown from a single loft in Bethel to a network of 12 premium locations across Kosovo.— each one designed from the ground up to remove distractions and amplify output.</p>
               <p className="text-slate-600 leading-relaxed mb-8">From solo founders to Fortune 500 teams, our members share one thing: they refuse to settle for ordinary workspaces.</p>
               <Link href="/booking" className="inline-block px-8 py-4 bg-teal-500 hover:bg-teal-600 text-white font-bold rounded-2xl transition-colors">Visit a Space</Link>
             </div>

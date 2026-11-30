@@ -53,15 +53,15 @@ export default function Footer() {
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-2.5 text-slate-400">
                 <MapPin className="w-4 h-4 text-teal-400 mt-0.5 flex-shrink-0" />
-                123 Innovation Drive, Tech Hub, CA 94105
+                Kosovo
               </li>
               <li className="flex items-center gap-2.5 text-slate-400">
                 <Phone className="w-4 h-4 text-teal-400 flex-shrink-0" />
-                +1 (555) 123-4567
+                +254 791249700
               </li>
               <li className="flex items-center gap-2.5 text-slate-400">
                 <Mail className="w-4 h-4 text-teal-400 flex-shrink-0" />
-                hello@kenzospace.com
+                kimitibrian@gmail.com
               </li>
               <li className="flex items-center gap-2.5 text-slate-400">
                 <Clock className="w-4 h-4 text-teal-400 flex-shrink-0" />
